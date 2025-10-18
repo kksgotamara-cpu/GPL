@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GOTAMARA PREMIER LEAGUE — GPL 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#004aad;
+      --secondary:#ff4081;
+      --accent:#00c853;
+      --bg:#f5f7fa;
+      --text:#0a0a0a;
+    }
+    body{margin:0;font-family:Inter,system-ui;background:var(--bg);color:var(--text);}
+    header{background:linear-gradient(90deg,var(--primary),var(--secondary));color:#fff;padding:1rem;text-align:center;}
+    header h1{margin:0;font-family:Montserrat;font-size:2rem;}
+    header img{width:100px;margin-bottom:10px;}
+
+    /* Hero - Upcoming Match */
+    .hero{max-width:1200px;margin:1.5rem auto;background:linear-gradient(135deg,#004aad20,#ff408120,#00c85320);padding:2rem;border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,0.1);}
+    .hero h2{text-align:center;margin-bottom:1rem;color:var(--primary);}
+    .match-card{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,0.1);padding:1rem;}
+    .team{display:flex;align-items:center;gap:0.8rem;}
+    .team img{width:64px;height:64px;border-radius:8px;background:#eee;}
+    .vs{font-weight:800;font-size:1.5rem;color:var(--secondary);}
+    .match-info{text-align:center;margin-top:1rem;color:var(--text);font-weight:600;}
+
+    /* Fixtures */
+    section{max-width:1200px;margin:2rem auto;padding:1rem;background:#fff;border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,0.1);}
+    section h2{color:var(--primary);margin-top:0;}
+    .fixture-img{width:100%;border-radius:12px;}
+    .fixture-list{margin-top:1rem;}
+    .fixture-day{margin-bottom:1.5rem;}
+    .fixture-day h3{color:var(--secondary);margin-bottom:0.5rem;}
+    .fixture-day p{margin:0.2rem 0;font-weight:500;}
+
+    /* Teams */
+    .teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;}
+    .team-card{background:linear-gradient(135deg,var(--secondary),var(--primary));color:#fff;padding:1rem;border-radius:10px;text-align:center;transition:transform 0.2s;}
+    .team-card:hover{transform:translateY(-6px);}
+    .team-card img{width:90px;height:90px;border-radius:50%;border:3px solid #fff;}
+    .team-card h3{margin:0.5rem 0 0;}
+
+    /* Points Table */
+    table{width:100%;border-collapse:collapse;margin-top:1rem;}
+    th,td{border:1px solid #ddd;padding:8px;text-align:center;}
+    th{background:var(--primary);color:#fff;}
+
+    /* Sponsors */
+    .sponsors{text-align:center;}
+    .sponsors img{margin:10px;width:200px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+
+
+    footer{text-align:center;padding:1rem;background:linear-gradient(90deg,var(--primary),var(--secondary));color:#fff;margin-top:2rem;}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="C:\Users\ILU\OneDrive\Desktop\GPL LOGO copy.png" alt="GPL Logo">
+    <h1>GOTAMARA PREMIER LEAGUE — GPL 2025</h1>
+    <p>Season 6 • Experience the thrill of village cricket</p>
+  </header>
+
+  <!-- Upcoming Match -->
+  <section class="hero">
+    <h2>Upcoming Match</h2>
+    <div class="match-card">
+      <div class="team">
+        <img src="E:\GPL 6\ALL TEAM LOGO\BLUE TIGERS PNG.png" alt="Gotamara Blue Tigers">
+        <div>
+          <strong>Gotamara Blue Tigers</strong>
+          <div style="font-size:12px;color:#555">Gotamara</div>
+        </div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="team">
+        <div style="text-align:right">
+          <strong>Red Bulls</strong>
+          <div style="font-size:12px;color:#555">Gotamara</div>
+        </div>
+        <img src="E:\GPL 6\ALL TEAM LOGO\RED BULLS.png" alt="Red Bulls">
+      </div>
+    </div>
+    <div class="match-info">19 OCT 2025 • 3:00 PM • Gotamara Ground</div>
+  </section>
+  <section class="hero">
+    <div class="match-card">
+      <div class="team">
+        <img src="E:\GPL 6\ALL TEAM LOGO\SPARTAN STRIKERS.png" alt="SPARTAN STRIKERS">
+        <div>
+          <strong>SPARTAN STRIKERS</strong>
+          <div style="font-size:12px;color:#555">Gotamara</div>
+        </div>
+      </div>
+      <div class="vs">VS</div>
+      <div class="team">
+        <div style="text-align:right">
+          <strong>LITU FIGHTERS</strong>
+          <div style="font-size:12px;color:#555">Gotamara</div>
+        </div>
+        <img src="E:\GPL 6\ALL TEAM LOGO\Litu Fighters Logo.jpg" alt="LITU FIGHTERS">
+      </div>
+    </div>
+    <div class="match-info">19 OCT 2025 • 1:30 PM • Gotamara Ground</div>
+  </section>
+
+
+  <!-- Fixtures -->
+  <section>
+    <h2>Fixtures</h2>
+    <div class="fixture-list">
+      <div class="fixture-day">
+        <h3>19 Oct — Day 1</h3>
+        <p>1:30 PM — Gotamara Blue Tigers vs Red Bulls</p>
+        <p>3:00 PM — Spartan Strikers vs Litu Fighters</p>
+      </div>
+      <div class="fixture-day">
+        <h3>20 Oct — Day 2 (Gotamara Blue Tigers rest)</h3>
+        <p>1:30 PM — Red Bulls vs Spartan Strikers</p>
+        <p>3:00 PM — Litu Fighters vs Aryan Club</p>
+      </div>
+      <div class="fixture-day">
+        <h3>21 Oct — Day 3 (Litu Fighters rest)</h3>
+        <p>1:30 PM — Gotamara Blue Tigers vs Spartan Strikers</p>
+        <p>3:00 PM — Aryan Club vs Red Bulls</p>
+      </div>
+      <div class="fixture-day">
+        <h3>22 Oct — Day 4</h3>
+        <p>1:30 PM — Gotamara Blue Tigers vs Aryan Club</p>
+        <p>3:00 PM — Litu Fighters vs Red Bulls</p>
+      </div>
+      <div class="fixture-day">
+        <h3>23 Oct — Day 5</h3>
+        <p>1:30 PM — Gotamara Blue Tigers vs Litu Fighters</p>
+        <p>3:00 PM — Spartan Strikers vs Aryan Club</p>
+      </div>
+    </div>
+  </section>
+  <!-- Points Table -->
+  <section>
+    <h2>Points Table</h2>
+    <table>
+      <thead>
+        <tr><th>Team</th><th>Played</th><th>Won</th><th>Lost</th><th>Points</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Gotamara Blue Tigers</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+        <tr><td>Red Bulls</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+        <tr><td>Spartan Strikers</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+        <tr><td>Litu Fighters</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+        <tr><td>Aryan Club</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Teams -->
+  <section>
+    <h2>Teams</h2>
+    <div class="teams">
+      <div class="team-card"><img src="E:\GPL 6\ALL TEAM LOGO\BLUE TIGERS PNG.png"?text=BT"><h3>Gotamara Blue Tigers</h3></div>
+      <div class="team-card"><img src="E:\GPL 6\ALL TEAM LOGO\Litu Fighters Logo.jpg"?text=LF"><h3>Litu Fighters</h3></div>
+      <div class="team-card"><img src="E:\GPL 6\ALL TEAM LOGO\RED BULLS.png"?text=RB"><h3>Red Bulls</h3></div>
+      <div class="team-card"><img src="E:\GPL 6\ALL TEAM LOGO\SPARTAN STRIKERS.png"?text=SS"><h3>Spartan Strikers</h3></div>
+      <div class="team-card"><img src="E:\GPL 6\ALL TEAM LOGO\ARYAN CLUB.png"?text=AC"><h3>Aryan Club</h3></div>
+    </div>
+  </section>
+
+
+
+  <!-- Sponsors -->
+  <section class="sponsors">
+    <h2>Our Sponsors</h2>
+    <img src="E:\GPL 6\ALL TEAM LOGO\BLUE TIGERS PNG.png" alt="Jagannath Ply">
+    <img src="https://via.placeholder.com/200x80?text=Rameswar+Electricals" alt="Rameswar Electricals">
+    <img src="https://via.placeholder.com/200x80?text=Blue+Sitaram+DJ" alt="Blue Sitaram DJ">
+    <img src="https://via.placeholder.com/200x80?text=SS+Transport" alt="SS Transport">
+  </section>
+
+  <footer>
+    © 2025 GOTAMARA PREMIER LEAGUE • Powered by Jagannath Ply & Hardware & Rameswar Electricals
+  </footer>
+</body>
+</html>
